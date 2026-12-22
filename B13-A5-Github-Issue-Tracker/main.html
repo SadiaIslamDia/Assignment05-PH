@@ -9,73 +9,74 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <nav class="top-bar">
-        <div class="brand-area">
-            <img src="assets/github-logo.png" alt="GitHub Logo" class="brand-img">
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <img src="assets/github-logo.png" alt="GitHub Logo" class="nav-pic">
             <h2>GitHub Issues Tracker</h2>
         </div>
 
-        <div class="nav-actions">
+        <div class="nav-controls">
             <div class="find-box">
                 <button id="find-btn" class="find-btn" title="Search">
                     <i class="ph ph-magnifying-glass"></i>
                 </button>
                 <input type="text" id="find-input" placeholder="Search issues...">
             </div>
-            <button class="add-issue-btn">
+            <button class="new-btn">
                 <i class="ph ph-plus"></i>
                 New Issue
             </button>
         </div>
     </nav>
 
-    <main class="board-wrap">
+    <main class="page-content">
 
-        <div class="tab-bar">
-            <button class="tab-item active" id="tab-all">All</button>
-            <button class="tab-item" id="tab-open">Open</button>
-            <button class="tab-item" id="tab-closed">Closed</button>
+        <div class="tab-group">
+            <button class="filter-tab active" id="btn-all">All</button>
+            <button class="filter-tab" id="btn-open">Open</button>
+            <button class="filter-tab" id="btn-closed">Closed</button>
         </div>
 
-        <div class="board-panel">
-            <div class="board-head">
-                <div class="head-left">
-                    <div class="icon-badge">
+        <div class="board-card">
+            <div class="board-top">
+                <div class="board-left">
+                    <div class="icon-ring">
                         <img src="assets/Aperture.png" alt="icon">
                     </div>
                     <div>
-                        <h3><span id="total-count">0</span> Issues</h3>
+                        <h3><span id="count-num">0</span> Issues</h3>
                         <p>Track and manage your project issues</p>
                     </div>
                 </div>
 
-                <div class="head-right">
-                    <div class="status-note">
-                        <span class="dot dot-open"></span>
+                <div class="board-right">
+                    <div class="legend-item">
+                        <span class="dot dot-green"></span>
                         <span>Open</span>
                     </div>
-                    <div class="status-note">
-                        <span class="dot dot-closed"></span>
+                    <div class="legend-item">
+                        <span class="dot dot-purple"></span>
                         <span>Closed</span>
                     </div>
                 </div>
             </div>
 
-            <div class="cards-box">
-                <div id="cards-wrap" class="cards-grid"></div>
+            <div class="board-body">
+                <div id="list-box" class="list-box"></div>
             </div>
         </div>
 
     </main>
 
-    <dialog id="issue-dialog" class="issue-dialog">
-        <div id="dialog-body" class="dialog-body"></div>
+    <dialog id="info-dialog" class="info-dialog">
+        <div id="info-body" class="info-body"></div>
     </dialog>
 
     <script src="js/main.js"></script>
