@@ -20,7 +20,7 @@ https://assignment05-ph.netlify.app/
 ## Project Files
 - `index.html` — Login page
 - `main.html` — Issues dashboard page
-- `css/style.css` — Styling and responsive layout
+- `style.css` — Styling and responsive layout
 - `js/login.js` — Login validation
 - `js/main.js` — API fetching, rendering, filtering, search, and modal logic
 
