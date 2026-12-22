@@ -3,7 +3,7 @@
 A simple web app to sign in, view issues from the API, filter them by status, search issues, and open issue details in a modal.
 
 ## Live Demo
-(https://assignment05-ph.netlify.app/)
+https://assignment05-ph.netlify.app/
 
 ## Demo Credentials
 - **Username:** admin
