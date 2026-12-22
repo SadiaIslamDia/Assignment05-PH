@@ -1,128 +1,52 @@
-# 🌟 Welcome To (সহজ সরল সিম্পল) Assignment - 5
+# GitHub Issues Tracker
 
-# **📅 Deadline For 60 marks:** 9th March, 2026 (11:59 pm ⏱️)  
-#  📅 No Deadline For 50 marks  
-# **📅 Deadline For 30 marks:** Any time after 9th March.
+A simple web app to sign in, view issues from the API, filter them by status, search issues, and open issue details in a modal.
 
----
+## Live Demo
+(https://assignment05-ph.netlify.app/)
 
-# Assignment-05: GitHub Issues Tracker
+## Demo Credentials
+- **Username:** admin
+- **Password:** admin123
 
+## Features
+- Login check with default admin credentials and redirect to the dashboard
+- Fetch and display issues in a responsive card grid (green top border for open, purple for closed)
+- Filter issues using All, Open, and Closed tabs with active tab state
+- Search issues by keyword using the search input or button
+- Loading spinner while fetching data
+- Modal view showing full details of a selected issue
 
-### **API Endpoints:**
-###  **All Issues:** 
-  - https://phi-lab-server.vercel.app/api/v1/lab/issues 
+## Project Files
+- `index.html` — Login page
+- `main.html` — Issues dashboard page
+- `css/style.css` — Styling and responsive layout
+- `js/login.js` — Login validation
+- `js/main.js` — API fetching, rendering, filtering, search, and modal logic
 
+## How to Run
+1. Open the project folder in VS Code.
+2. Run `index.html` with Live Server (or open it in a browser).
 
-###  **Single Issue:**
-   - https://phi-lab-server.vercel.app/api/v1/lab/issue/{id}
+## Questions & Answers
 
-   - Example: https://phi-lab-server.vercel.app/api/v1/lab/issue/33
+- 1️⃣ What is the difference between var, let, and const?
+  **Answer:
+    var can be redeclared and updated.
+    let can be updated but not redeclared.
+    const cannot be updated or redeclared.**
+  
 
+- 2️⃣ What is the spread operator (...)?
+  **Answer: The spread operator(...) is used to copy or expand element of an array object.** 
 
-###  **Search Issue:** https://phi-lab-server.vercel.app/api/v1/lab/issues/search?q={searchText}
+- 3️⃣ What is the difference between map(), filter(), and forEach()?
+  **Answer: map() returns a new array after changing elements.
+    filter() returns a new array with selected elements.
+    foreach() runs a function for each element but does not return a new array.** 
 
-   - Example:  https://phi-lab-server.vercel.app/api/v1/lab/issues/search?q=notifications
+- 4️⃣ What is an arrow function?
+  **Answer: An arrow function is a shorter way to write a function in JavaScript using => symbol.** 
 
-
----
-
-## 📝 Main Requirements
-
-## 🎨 Design Part
-
-## Login Page
-- Create a login page containing a logo, title, and sub-title
-- Below that, there will be 2 inputs, a sign-in button, and a demo credential to sign in. Follow the Figma for this page 
-- Styled as per Figma
-
-## Main Page: 
-
-### Navbar: 
-
-- Navbar with website logo/name on the left
-- Search input and button on the right
-
-### Tab Section like Figma: 
-
-- 3 tab ( All, Open, Closed) at the top of this section.(**All**, **Open**, **Closed**)
-
-- Below the tab, there will be an icon, the issue count, some text on the left, and an open and closed marker on the right
-
-- Responsiveness: The website should be responsive for mobile devices. It is totally up to you. 
-
-
---- 
-
-
-## ⚙️ Functionalities
-- In login page, there will be default admin credentials (username, password). You need to sign in using these credentials.
-
-- Load all issues and display as per Figma
-
-- On clicking on an open or closed tab, it will load the issues data of the related tab and show it in a display-like card in a 4-column layout like Figma. By default, it will show all data 
-
-- Each card shows:
-  - Title
-  - Description
-  - Status 
-  - Author
-  - Priority
-  - Label
-  - CreatedAt
-- Clicking on an issue  card will open a modal and show all the information about that Issue. 
-
-### 🚀 Challenges
-
-
-- Show the card Top border based on their category(open, closed), open card will have Green Boder, closed card will have a purple border on top. 
-
-- Loading spinner on data load
-
-- Show active button on changing category names
-
-- Implement Search Functionality and 8 meaningful github commit.  
-
-- Create a readme file and answer this question on your own. Don’t copy-paste from Google or any AI chatbot. 
-    - 1️⃣ What is the difference between var, let, and const?
-    - 2️⃣ What is the spread operator (...)?
-    - 3️⃣ What is the difference between map(), filter(), and forEach()?
-    - 4️⃣ What is an arrow function?
-    - 5️⃣ What are template literals?
-
-
----
-
-## 🛠️ Technology Stack
-
-- **HTML**
-- **CSS** (Vanilla/Tailwind/DaisyUI)
-- **JavaScript** (Vanilla)
-
----
-
-## 🔑 Demo Credentials
-
-```text
-Username: admin
-Password: admin123
-```
-
-
----
-
-### Optional: 
- - No need to show status: Open, Closed styles On modals. 
- - No Need to show icon on labels 
- - No need to apply styles on Priority 
---- 
-
-
-## 📤 What to submit
-
-- **GitHub Repository Link:**
-- **Live Site Link:**
-
----
-
-
+- 5️⃣ What are template literals?
+  **Answer: Template literals are used to  create strings with backticks**
