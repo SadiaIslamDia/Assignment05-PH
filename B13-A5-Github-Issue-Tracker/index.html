@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Issues Tracker</title>
+    <link rel="icon" href="assets/github-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div id="auth-view" class="auth-wrap">
+        <main class="auth-box">
+            <div class="auth-header">
+                <img src="assets/github-logo.png" alt="GitHub Logo" class="auth-logo">
+                <div class="auth-titles">
+                    <h1>GitHub Issues Tracker</h1>
+                    <p>Sign in to manage your issues</p>
+                </div>
+            </div>
+
+            <form id="signin-form" class="signin-form">
+                <div class="input-group-list">
+                    <div class="input-row">
+                        <label for="user-name" class="user-label">Username</label>
+                        <div class="input-wrap">
+                            <input type="text" id="user-name" placeholder="Enter Username" class="text-field">
+                            <p class="helper-note">Default: admin</p>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <label for="user-pass">Password</label>
+                        <div class="input-wrap">
+                            <input type="password" id="user-pass" placeholder="Enter Password" class="text-field pass-field">
+                            <p class="helper-note helper-accent">Default: admin123</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="signin-btn">Sign In</button>
+            </form>
+
+            <div class="divider-or">
+                <span class="bar"></span>
+                <span>OR</span>
+                <span class="bar"></span>
+            </div>
+
+            <div class="demo-area">
+                <p class="demo-heading">Demo Credentials:</p>
+                <div class="demo-card">
+                    <p>Username: admin<br>Password: admin123</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="app-view" style="display: none;">
+        <nav class="top-nav">
+            <div class="brand-side">
+                <img src="assets/github-logo.png" alt="GitHub Logo" class="brand-logo">
+                <h2>GitHub Issues Tracker</h2>
+            </div>
+
+            <div class="nav-tools">
+                <div class="search-wrap">
+                    <button id="find-btn" class="find-btn" title="Search">
+                        <i class="ph ph-magnifying-glass"></i>
+                    </button>
+                    <input type="text" id="find-input" placeholder="Search issues...">
+                </div>
+                <button class="create-btn">
+                    <i class="ph ph-plus"></i>
+                    New Issue
+                </button>
+            </div>
+        </nav>
+
+        <main class="board-main">
+            <div class="filter-tabs">
+                <button class="filter-tab active" id="btn-all">All</button>
+                <button class="filter-tab" id="btn-open">Open</button>
+                <button class="filter-tab" id="btn-closed">Closed</button>
+            </div>
+
+            <div class="board-box">
+                <div class="board-top">
+                    <div class="board-info">
+                        <div class="icon-circle">
+                            <img src="assets/Aperture.png" alt="icon">
+                        </div>
+                        <div>
+                            <h3><span id="total-issues">0</span> Issues</h3>
+                            <p>Track and manage your project issues</p>
+                        </div>
+                    </div>
+
+                    <div class="legend-row">
+                        <div class="legend-item">
+                            <span class="dot dot-open"></span>
+                            <span>Open</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="dot dot-closed"></span>
+                            <span>Closed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-area">
+                    <div id="issue-list" class="issue-grid"></div>
+                </div>
+            </div>
+        </main>
+
+        <dialog id="detail-dialog" class="detail-dialog">
+            <div id="detail-body" class="detail-body"></div>
+        </dialog>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
