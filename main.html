@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Issues Tracker</title>
+    <link rel="icon" href="assets/github-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <img src="assets/github-logo.png" alt="GitHub Logo" class="nav-pic">
+            <h2>GitHub Issues Tracker</h2>
+        </div>
+
+        <div class="nav-controls">
+            <div class="find-box">
+                <button id="find-btn" class="find-btn" title="Search">
+                    <i class="ph ph-magnifying-glass"></i>
+                </button>
+                <input type="text" id="find-input" placeholder="Search issues...">
+            </div>
+            <button class="new-btn">
+                <i class="ph ph-plus"></i>
+                New Issue
+            </button>
+        </div>
+    </nav>
+
+    <main class="page-content">
+
+        <div class="tab-group">
+            <button class="filter-tab active" id="btn-all">All</button>
+            <button class="filter-tab" id="btn-open">Open</button>
+            <button class="filter-tab" id="btn-closed">Closed</button>
+        </div>
+
+        <div class="board-card">
+            <div class="board-top">
+                <div class="board-left">
+                    <div class="icon-ring">
+                        <img src="assets/Aperture.png" alt="icon">
+                    </div>
+                    <div>
+                        <h3><span id="count-num">0</span> Issues</h3>
+                        <p>Track and manage your project issues</p>
+                    </div>
+                </div>
+
+                <div class="board-right">
+                    <div class="legend-item">
+                        <span class="dot dot-green"></span>
+                        <span>Open</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="dot dot-purple"></span>
+                        <span>Closed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="board-body">
+                <div id="list-box" class="list-box"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <dialog id="info-dialog" class="info-dialog">
+        <div id="info-body" class="info-body"></div>
+    </dialog>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
