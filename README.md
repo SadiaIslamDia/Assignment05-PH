@@ -31,6 +31,8 @@ https://assignment05-ph.netlify.app/
 ## Questions & Answers
 
 - 1️⃣ What is the difference between var, let, and const?
+
+  
   **Answer:
     var can be redeclared and updated.
     let can be updated but not redeclared.
@@ -38,15 +40,20 @@ https://assignment05-ph.netlify.app/
   
 
 - 2️⃣ What is the spread operator (...)?
+
+
   **Answer: The spread operator(...) is used to copy or expand element of an array object.** 
 
 - 3️⃣ What is the difference between map(), filter(), and forEach()?
+
   **Answer: map() returns a new array after changing elements.
     filter() returns a new array with selected elements.
     foreach() runs a function for each element but does not return a new array.** 
 
 - 4️⃣ What is an arrow function?
+
   **Answer: An arrow function is a shorter way to write a function in JavaScript using => symbol.** 
 
 - 5️⃣ What are template literals?
+
   **Answer: Template literals are used to  create strings with backticks**
